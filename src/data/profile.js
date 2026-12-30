@@ -30,6 +30,7 @@ export const profile = {
       label: 'LinkedIn',
       href: 'https://www.linkedin.com/in/%C4%91%E1%BA%B7ng-phong-348b2a403/',
     },
+    { label: 'LeetCode', href: 'https://leetcode.com/u/gnohpdg/' },
   ],
 
   projectCategories: ['All', 'AI', 'Data', 'Tool', 'Study'],
