@@ -8,7 +8,7 @@ export const profile = {
   brand: 'gnohpdg:((',
   name: 'Phong Đặng',
   greeting: 'Xin chào, mình là',
-  role: 'AI & Data Enthusiast',
+  role: 'AI & Data Engineer Intern · CS Student at UET',
   status: 'Đang học & khám phá AI · Data',
   location: 'Vietnam',
   headline: 'Mình thích khám phá cách AI và dữ liệu giải quyết những bài toán thực tế.',
